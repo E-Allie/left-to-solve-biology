@@ -1,0 +1,21 @@
+import SDM.GridPass
+
+/-! Rational scales for the five finite range calculations. -/
+namespace Bio.glucose_insulin_sdm_global_stability.Grid
+
+def gridG7 : Data :=
+  ⟨31137, 5833331069, 5833352257, 707776, 707783, 6344438528, 6344445155, 28, 30⟩
+
+def gridG27 : Data :=
+  ⟨20000, 1395679604, 1395679628, 175110696, 175110703, 8261079241, 8261079267, 165, 120⟩
+
+def gridM27 : Data :=
+  ⟨20000, 1395679604, 1395679628, 175110696, 175110703, 7508534526, 7508534557, 110, 72⟩
+
+def gridS27 : Data :=
+  ⟨20000, 1395679604, 1395679628, 175110696, 175110703, 5454454795, 5454454841, 52, 31⟩
+
+def gridS7 : Data :=
+  ⟨31137, 5833331069, 5833352257, 707776, 707783, 7898365219, 7898369499, 54, 45⟩
+
+end Bio.glucose_insulin_sdm_global_stability.Grid
